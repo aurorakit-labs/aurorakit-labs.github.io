@@ -95,6 +95,20 @@
   footer{margin-top:34px; padding-top:20px; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; color:var(--muted); font-size:13.5px}
   footer a{color:var(--primary); text-decoration:none; font-weight:650}
   @media (prefers-color-scheme: dark){ footer a{color:#4FD1B5} }
+
+  /* Real screenshots gallery */
+  .shots{padding:30px 0 6px}
+  .shots h2{font-size:26px; letter-spacing:-.02em; margin:0 0 6px}
+  .shots p.lead{color:var(--muted); margin:0 0 20px; font-size:15.5px}
+  .shot-row{display:grid; grid-template-columns:repeat(4,1fr); gap:16px}
+  @media (max-width:900px){ .shot-row{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:480px){ .shot-row{grid-template-columns:1fr 1fr; gap:10px} }
+  .shot{margin:0}
+  .shot .frame{background:#0E2A26; border-radius:30px; padding:7px; box-shadow:var(--shadow); transition:transform .2s ease}
+  .shot:hover .frame{transform:translateY(-5px) rotate(-.5deg)}
+  .shot img{width:100%; display:block; border-radius:24px}
+  .shot figcaption{margin-top:11px; font-size:13.5px; line-height:1.5; color:var(--muted); text-align:center}
+  .shot figcaption b{color:var(--ink); display:block; font-size:14.5px}
 </style>
 </head>
 <body>
@@ -119,20 +133,7 @@
 
     <div class="phone-wrap" aria-hidden="true">
       <div class="phone"><div class="screen">
-        <div class="notch"></div>
-        <div class="scr-head"><b>Tạp hóa Minh Anh</b><span class="pill">Quầy 01 · Đang bán</span></div>
-        <div class="items">
-          <div class="item"><div class="thumb">🍜</div><div><div class="nm">Mì Hảo Hảo</div><div class="qt">×5 · 4.500đ</div></div><div class="pr">22.500đ</div></div>
-          <div class="item"><div class="thumb">🥤</div><div><div class="nm">Coca-Cola</div><div class="qt">×2 · 10.000đ</div></div><div class="pr">20.000đ</div></div>
-          <div class="item"><div class="thumb">🍪</div><div><div class="nm">Oreo</div><div class="qt">×1 · 15.000đ</div></div><div class="pr">15.000đ</div></div>
-        </div>
-        <div class="total">
-          <div class="row"><span>Khách đưa</span><span>100.000đ</span></div>
-          <div class="big"><span>Tổng cộng</span><b>57.500đ</b></div>
-          <div class="row"><span>Tiền thừa</span><b>42.500đ</b></div>
-          <div class="qr"><div class="code"></div><span>VietQR đúng số tiền,<br>nội dung là mã đơn</span></div>
-          <div class="paybtn">Thanh toán &amp; in bill</div>
-        </div>
+        <img src="assets/thanh-toan.jpg" alt="Màn hình Thanh toán của Quầy Tạp Hóa trên iPhone thật" style="width:100%;height:100%;object-fit:cover;display:block">
       </div></div>
     </div>
   </section>
@@ -147,6 +148,18 @@
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V10h3v10zm6.5 0V4h3v16zM17 20v-7h3v7z"/></svg></div><h3>Doanh thu rõ ràng</h3><p>Trang chủ và widget màn hình khóa hiện doanh thu hôm nay, số đơn và so sánh kỳ trước — chủ shop thấy, nhân viên chỉ bán hàng.</p></div>
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9h-3a6 6 0 1 1-6-6v3l5-4-5-4z" transform="rotate(90 12 12)"/></svg></div><h3>Ghép quầy cho nhân viên</h3><p>Mở quầy chung trong mạng nội bộ bằng mã mời 6 số; máy nhân viên nhận mã quầy riêng, đơn hàng đồng bộ về máy chủ quầy.</p></div>
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 3h11l4 4v14H5zm10 1.5V8h3.5zM8 12h8v2H8zm0 4h8v2H8z"/></svg></div><h3>Nhập hàng theo lô</h3><p>Nhập sản phẩm bằng file Excel mẫu của tiệm, tự sinh mã và in tem mã vạch; lỗi báo từng dòng trước khi ghi.</p></div>
+    </div>
+  </section>
+
+  
+  <section class="shots" id="anh-that">
+    <h2>Ảnh thật từ máy bán hàng</h2>
+    <p class="lead">Chụp trực tiếp trên iPhone đang chạy bản thử nghiệm — thông tin khách hàng đã làm mờ.</p>
+    <div class="shot-row">
+      <figure class="shot"><div class="frame"><img src="assets/phieu-ban-hang.jpg" alt="Phiếu bán hàng trong Quầy Tạp Hóa" loading="lazy"></div><figcaption><b>Phiếu bán hàng</b>In bill, chia sẻ PDF, mã đơn rõ ràng</figcaption></figure>
+      <figure class="shot"><div class="frame"><img src="assets/san-pham.jpg" alt="Danh sách sản phẩm trong Quầy Tạp Hóa" loading="lazy"></div><figcaption><b>Sản phẩm</b>Tìm theo tên hoặc mã vạch</figcaption></figure>
+      <figure class="shot"><div class="frame"><img src="assets/vietqr.jpg" alt="Cài đặt thanh toán VietQR trong Quầy Tạp Hóa" loading="lazy"></div><figcaption><b>VietQR trên máy</b>Tạo mã ngay trên máy, không cần Internet</figcaption></figure>
+      <figure class="shot"><div class="frame"><img src="assets/quay-chung.jpg" alt="Ghép quầy cho nhân viên trong Quầy Tạp Hóa" loading="lazy"></div><figcaption><b>Quầy chung</b>Mã mời 6 số cho máy nhân viên</figcaption></figure>
     </div>
   </section>
 
