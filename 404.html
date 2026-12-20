@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quầy Tạp Hóa</title>
+</head>
+<body>
+<p>Trang này mở trong ứng dụng Quầy Tạp Hóa.</p>
+<p id="open-app" hidden><a id="open-link" href="#">Mở trong ứng dụng</a></p>
+<script>
+(function () {
+  var m = location.pathname.match(/^\/app\/shop\/([^\/]+)(\/revenue)?\/?$/);
+  if (m) {
+    var url = "quaytaphoa://shop/" + encodeURIComponent(m[1]) + (m[2] ? "/revenue" : "");
+    document.getElementById("open-link").href = url;
+    document.getElementById("open-app").hidden = false;
+  }
+})();
+</script>
+</body>
+</html>
